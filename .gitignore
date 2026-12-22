@@ -93,12 +93,15 @@ TestResults/
 *.rom
 *.bin
 *.smd
-*.md
 *.nes
 *.sfc
 *.iso
 *.cue
 *.cso
+
+# Documentation (explicitly included)
+!README.md
+!docs/**/*.md
 
 # Temporary files
 *.tmp
