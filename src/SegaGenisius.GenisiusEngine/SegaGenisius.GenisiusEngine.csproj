@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SegaGenisius.GenisiusEngine</RootNamespace>
+  </PropertyGroup>
+</Project>

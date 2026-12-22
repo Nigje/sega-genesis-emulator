@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>SegaGenisius.Emulator</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SegaGenisius.Core\SegaGenisius.Core.csproj" />
+    <ProjectReference Include="..\SegaGenisius.GenisiusEngine\SegaGenisius.GenisiusEngine.csproj" />
+  </ItemGroup>
+</Project>
