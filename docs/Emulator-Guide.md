@@ -82,6 +82,6 @@ dotnet run --project tests/SegaGenisius.SmokeTests -c Release --no-build
 ```
 
 The checks cover CPU reset and interrupts, cartridge and RAM access, video ports and frame dimensions, controller reads, sound output, and bitmap round trips.
-
-
-
+
+
+
